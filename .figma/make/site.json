@@ -1,0 +1,10 @@
+{
+  "description": "Streamline Hajj and Umrah bookings with a user-friendly platform for passengers and agents, offering real-time updates, document management, and seamless transactions.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
